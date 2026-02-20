@@ -1,0 +1,7 @@
+---
+app_name: quiz-ansible
+app_repo: https://gitlab.com/ftutorials-labs/quiz-ansible.git
+app_dest: /opt/quiz-ansible
+app_port: 3000
+node_version_redhat: "23.x"
+

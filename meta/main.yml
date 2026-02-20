@@ -1,0 +1,18 @@
+---
+galaxy_info:
+  author: votre_nom
+  description: Deploy quiz-ansible Node.js application
+  license: MIT
+  min_ansible_version: 2.9
+  platforms:
+    - name: EL
+      versions: ['8','9']
+    - name: Debian
+      versions: ['10','11','12']
+  galaxy_tags:
+    - nodejs
+    - web
+    - gitlab
+    - application
+
+dependencies: []
